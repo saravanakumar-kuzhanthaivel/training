@@ -2,3 +2,4 @@ playwright
 pyautogui
 pillow
 pyscreeze
+streamlit
